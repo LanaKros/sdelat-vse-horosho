@@ -1,0 +1,50 @@
+<!<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Нажми на меня</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="button-container">
+    <button class="magic-button">Нажми на меня</button>
+  </div>
+
+  <div class="result">
+    <img id="result-image" src="" alt="" style="display: none; max-width: 300px;">
+    <p id="result-text"></p>
+  </div>
+
+  <script>
+    const images = [
+      { src: "1.Плывешь к плану.jpg", text: "💩 Сегодня ты не тонешь — ты плывёшь к плану!" },
+      { src: "images/2.Слив клиента.jfif", text: "🚽 Пусть клиенты сливаются... только в CRM!" },
+      { src: "images/4.МАМА.jpg", text: "🧼 Чистых тебе сделок и никаких утечек!" },
+      { src: "images/5.Звонок.jpg", text: "📞 Пусть ни один звонок не уходит в слив!" },
+      { src: "images/6.Бонусы.png", text: "💦 Пусть бонусы льются, как дождь в ливнёвку!" },
+      { src: "images/7.Лучший.jpg", text: "🚿 Будь сегодня мощным, как профессиональный напор гидродинамики!" },
+      { src: "images/8. Зависшие.jpg", text: "🛁 Очисти воронку от «зависших» клиентов!" },
+      { src: "images/9.Грязная работа.jpg", text: "🛠 Не бойся грязной работы – бойся пустого плана!" },
+      { src: "images/10.Удача.jpeg", text: "🪤 Пусть сегодня удача попадёт к тебе, а не в фильтр!" },
+      { src: "images/11.ВИП.jpg", text: "💵 Закрой сделку так, будто это затор на VIP-объекте!" },
+      { src: "images/12.KPI.jpg", text: "🧽 Пусть KPI сияют, как отмытая фановая труба!" },
+      { src: "images/13. успех.jfif", text: "🔧 Сегодня ты сантехник сделок – лови свою трубу успеха!!" },
+      { src: "images/14.Деньги.jpg", text: "🪜 Пусть каждый лид сегодня станет прочисткой к деньгам!" },
+      { src: "images/15. Жирный клиент", text: "🐁 Ни одного «мышиного» клиента — только жирные сделки!" },
+      { src: "images/16.Цель.jpg", text: "🧻 Не промахнись как с бумагой в сортире — попади в цель!" },
+      { src: "images/3.Возражения.jpg", text: "🪠 Пробей все возражения, как будто это засор в кухонной трубе!" },
+    ];
+
+    const button = document.querySelector('.magic-button');
+    const resultImage = document.getElementById('result-image');
+    const resultText = document.getElementById('result-text');
+
+    button.addEventListener('click', function () {
+      const random = images[Math.floor(Math.random() * images.length)];
+      resultImage.src = random.src;
+      resultImage.style.display = 'block';
+      resultText.textContent = random.text;
+    });
+  </script>
+</body>
+</html>

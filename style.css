@@ -1,0 +1,32 @@
+/* Убираем отступы и растягиваем фон на весь экран */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(to bottom, #f2f2f2, #dcdcdc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+/* Контейнер кнопки по центру */
+.button-container {
+  text-align: center;
+}
+
+/* Сама кнопка */
+.magic-button {
+  font-size: 18px;
+  padding: 15px 30px;
+  background-color: #eeeeee;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 0 #444444;
+  cursor: pointer;
+  transition: all 0.1s ease-in-out;
+}
+
+/* Анимация при нажатии */
+.magic-button:active {
+  transform: t
